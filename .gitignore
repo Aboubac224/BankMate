@@ -218,3 +218,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===========================================
+# BankMate-specific exclusions
+# ===========================================
+
+# Environnement variables and secrets
+.env.*
+!.env.example
+
+# Local IDE configuration
+.idea/
+.vscode/
+
+# Private data and secrets
+secrets/
+data/private/
